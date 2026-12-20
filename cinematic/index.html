@@ -2,60 +2,77 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0b0b0d">
-<title>IMAGIX — Cinematic Web Concept</title>
-<meta name="description" content="Атмосферный кинематографичный концепт первого экрана для сайта: свет, глубина и фотореалистичная фактура.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0b0c">
+<meta name="description" content="IMAGIX STUDIO — кинематографичный концепт фотореалистичного веб-сайта.">
+<title>IMAGIX STUDIO — Cinematic Concept</title>
 <link rel="preconnect" href="https://images.unsplash.com">
 <style>
-:root{color-scheme:dark;--ink:#f6f2ea;--mute:#c7b9a4;--accent:#d8aa70}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#0b0b0d;color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Arial,sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}button,a{-webkit-tap-highlight-color:transparent}a:focus-visible,button:focus-visible{outline:2px solid #f6cf92;outline-offset:4px}
-.hero{min-height:100svh;min-height:100dvh;position:relative;isolation:isolate;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
-.hero:before{content:"";position:absolute;inset:-3%;z-index:-3;background-image:url("https://images.unsplash.com/photo-1749497707813-0704f0d15109?auto=format&fit=crop&w=2200&q=85");background-size:cover;background-position:center center;transform:scale(1.08);animation:push 22s ease-in-out infinite alternate;filter:contrast(1.07) saturate(.83) brightness(.76)}
-.hero:after{content:"";position:absolute;inset:0;z-index:-2;background:linear-gradient(90deg,rgba(6,7,8,.90) 0%,rgba(8,8,10,.74) 29%,rgba(9,9,11,.29) 66%,rgba(5,6,7,.30) 100%),linear-gradient(0deg,rgba(6,6,7,.76),transparent 38%,rgba(6,6,7,.48) 100%)}
-.glow{pointer-events:none;position:absolute;z-index:-1;width:44vw;height:32vw;right:4vw;top:18vh;background:radial-gradient(ellipse,rgba(236,141,55,.19),transparent 68%);filter:blur(55px);mix-blend-mode:screen;animation:glimmer 8s ease-in-out infinite alternate}
-header{height:94px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(24px,6vw,104px);position:relative;z-index:10}
-.brand{letter-spacing:.34em;font-size:17px;font-weight:600}nav{display:flex;gap:clamp(20px,3vw,46px);align-items:center}nav a{font-size:13px;color:#f3eee7e0;transition:color .2s}nav a:hover{color:#f6c28c}
-.nav-pill{border:1px solid #f4e8d25c;padding:12px 24px;border-radius:40px}
-.menu{display:none;border:1px solid #ffffff42;border-radius:50%;width:42px;height:42px;background:#1118;color:white;font-size:22px;cursor:pointer}
-.hero-main{width:100%;padding:5vh clamp(24px,9vw,145px) 9vh;max-width:1150px}
-.kicker{display:flex;gap:12px;align-items:center;font-size:11px;letter-spacing:.38em;text-transform:uppercase;color:#ead6bd;margin-bottom:30px}.kicker:before{content:"";width:44px;height:1px;background:var(--accent)}
-h1{font-size:clamp(57px,9.8vw,145px);font-weight:250;letter-spacing:-.065em;line-height:.92;margin:0 0 29px}h1 em{font-family:Georgia,serif;font-weight:400;letter-spacing:-.065em;color:#e9c49a}
-.lede{color:#dbd0c4;line-height:1.7;font-size:clamp(15px,1.6vw,19px);max-width:480px;margin:0 0 36px}
-.actions{display:flex;gap:14px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:24px;justify-content:center;min-height:52px;padding:0 26px;border-radius:3px;border:1px solid #e8ddd277;font-size:12px;letter-spacing:.12em;text-transform:uppercase;transition:background .25s,transform .25s}.btn:hover{transform:translateY(-3px);background:#ffffff18}.btn.primary{background:#f4eadc;color:#1c1815;border-color:#f4eadc}.btn.primary:hover{background:#f1c98e}
-.hero-bottom{padding:0 clamp(24px,6vw,104px) 34px;display:flex;justify-content:space-between;align-items:end;color:#e9dccbb3;font-size:11px;letter-spacing:.18em;text-transform:uppercase}.scroll-link{display:flex;align-items:center;gap:12px}.scroll-dot{width:27px;height:43px;border:1px solid #e9dccb80;border-radius:18px;display:flex;justify-content:center;padding-top:7px}.scroll-dot:before{content:"";height:7px;width:3px;border-radius:10px;background:#e9dccb;animation:scroll 1.7s infinite}
-section.content{padding:110px clamp(24px,9vw,145px);background:#100f10}section.content:nth-of-type(odd){background:#161311}.eyebrow{font-size:12px;color:var(--accent);letter-spacing:.32em;text-transform:uppercase}.content h2{font-weight:350;font-size:clamp(35px,5vw,66px);line-height:1.06;max-width:760px;letter-spacing:-.045em;margin:18px 0 24px}.content p{max-width:650px;line-height:1.8;color:#c9bbb1;font-size:16px}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:45px}.feature{min-height:170px;padding:27px 24px;border:1px solid #d4b28d38;background:linear-gradient(120deg,#2c241e91,#16141470)}.feature b{font-size:11px;letter-spacing:.19em;color:#dfb788}.feature h3{font-weight:450;font-size:22px;margin:18px 0 10px}.feature p{font-size:13px;margin:0}footer{padding:32px clamp(24px,9vw,145px);display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:#8e8882;font-size:12px;border-top:1px solid #ffffff16}
-@keyframes push{to{transform:scale(1.02) translateX(-1.3%)}}@keyframes glimmer{to{opacity:.35;transform:translateY(4vh)}}@keyframes scroll{to{transform:translateY(14px);opacity:0}}
-@media(max-width:700px){header{height:70px;padding:0 24px}.brand{font-size:14px;letter-spacing:.28em}.menu{display:block}nav{display:none;position:absolute;top:65px;left:16px;right:16px;padding:20px;border:1px solid #e8ccad33;border-radius:12px;background:#121111f0;backdrop-filter:blur(20px);flex-direction:column;align-items:stretch;gap:0}nav.open{display:flex}nav a{padding:13px}.nav-pill{border:0;padding:13px}.hero:before{background-position:62% center}.hero:after{background:linear-gradient(90deg,#08090bd9,#0b0b0b52),linear-gradient(0deg,#060606d9,transparent 45%,#09090a55)}.hero-main{padding:10vh 28px 7vh}.kicker{font-size:9px;letter-spacing:.25em}.kicker:before{width:24px}h1{font-size:clamp(59px,16vw,100px)}.lede{font-size:15px;max-width:330px}.btn{padding:0 20px;gap:13px;font-size:11px}.hero-bottom{padding:0 28px 28px;font-size:9px}.feature-grid{grid-template-columns:1fr}.content{padding:74px 28px!important}.content h2{font-size:40px}.glow{width:90vw;height:90vw;right:-20vw;top:25vh}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+:root{--sand:#e5bc8c;--white:#f8f4ee;--muted:#dfd4c9;--bg:#0c0c0e}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+button,a{font:inherit;color:inherit}a{text-decoration:none}button{cursor:pointer}
+a:focus-visible,button:focus-visible{outline:2px solid #f2cb9b;outline-offset:5px}
+.hero{min-height:100vh;min-height:100svh;position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column}
+.visual{position:absolute;inset:0;z-index:-3;overflow:hidden;background:radial-gradient(ellipse at 69% 47%,#845438 0%,#1e1b1a 55%,#090a0c 100%)}
+.visual img{width:100%;height:100%;display:block;object-fit:cover;object-position:center 55%;filter:saturate(.88) contrast(1.11) brightness(.78);transform:scale(1.075);animation:camera 25s ease-in-out infinite alternate}
+.visual:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,7,10,.95) 0%,rgba(8,8,10,.78) 24%,rgba(8,8,9,.38) 58%,rgba(8,8,10,.21) 100%),linear-gradient(0deg,rgba(4,5,7,.83) 0%,transparent 35%,rgba(0,0,0,.37) 100%);pointer-events:none}
+.ambience{position:absolute;z-index:-1;right:7%;top:26%;width:min(60vw,760px);height:min(53vw,600px);border-radius:50%;background:radial-gradient(ellipse,rgba(255,142,37,.15),rgba(255,166,64,.03) 42%,transparent 71%);mix-blend-mode:screen;filter:blur(30px);pointer-events:none;animation:lamp 9s ease-in-out infinite alternate}
+.ambience:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse,rgba(247,171,88,.08),transparent 67%);filter:blur(50px)}
+.grain{pointer-events:none;position:absolute;inset:0;opacity:.12;z-index:2;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 160 160' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.81' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.25'/%3E%3C/svg%3E")}
+.header{height:98px;padding:0 clamp(24px,6.5vw,110px);display:flex;align-items:center;justify-content:space-between;gap:30px;position:relative;z-index:10}
+.logo{display:flex;flex-direction:column;letter-spacing:.38em;line-height:1.15;white-space:nowrap;font-size:22px;font-weight:370}.logo small{font-size:8px;font-weight:450;letter-spacing:.42em;text-align:right;margin-top:8px;opacity:.8}
+.nav{display:flex;align-items:center;gap:clamp(14px,2.8vw,42px)}.nav a{font-size:13px;white-space:nowrap;color:#f8f3ede6;transition:color .3s}.nav a:hover{color:var(--sand)}.nav a.active{border-bottom:1px solid var(--sand);padding-bottom:6px}
+.outline{font-size:12px;letter-spacing:.03em;border:1px solid #f6eee6a1;padding:12px 24px;border-radius:40px;white-space:nowrap;background:#0003;backdrop-filter:blur(6px);transition:background .25s}.outline:hover{background:#fff2}
+.burger{display:none;background:#0005;border:1px solid #e4d8cc80;width:43px;height:43px;border-radius:50%;color:white;font-size:23px}
+.hero-body{width:100%;flex:1;display:flex;align-items:center;padding:55px clamp(28px,13vw,225px) 75px;position:relative;z-index:3}
+.intro{max-width:760px;transform:translateY(-2vh)}.overline{display:flex;align-items:center;gap:14px;text-transform:uppercase;color:#e8d3c3;letter-spacing:.28em;font-size:clamp(9px,1vw,12px)}.overline:before{content:"";height:1px;width:46px;background:#d5af84}
+h1{font-size:clamp(46px,6vw,95px);font-weight:270;letter-spacing:.19em;line-height:1.1;margin:30px 0 29px;text-shadow:0 3px 50px #0009}
+.description{max-width:520px;font-size:clamp(15px,1.45vw,19px);line-height:1.7;color:#e8dfd7;margin:0 0 42px;font-weight:350}
+.ctas{display:flex;gap:17px;flex-wrap:wrap}.button{min-height:54px;padding:0 29px;display:inline-flex;align-items:center;justify-content:center;gap:20px;border-radius:99px;font-size:13px;transition:transform .2s,background .2s}.button:hover{transform:translateY(-2px)}.button.main{background:#f5f1e9;color:#202020;border:1px solid #f5f1e9}.button.main:hover{background:#e6c3a2}.button.alt{border:1px solid #f1ebe19b;background:#08080922;backdrop-filter:blur(6px)}.button.alt:hover{background:#ffffff19}
+.progress-nav{position:absolute;right:5vw;top:50%;transform:translateY(-50%);z-index:4;display:flex;align-items:center;gap:17px;flex-direction:column;font-size:12px;color:#b2aca7}.progress-nav a{display:grid;place-items:center;width:25px;height:25px}.progress-nav a.active{color:white}.progress-nav i{height:50px;width:1px;background:#fff9;display:block}
+.hero-footer{z-index:4;position:relative;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:22px clamp(24px,6.5vw,110px) 28px;font-size:11px;color:#eee2d7;letter-spacing:.08em}.hero-footer a{transition:color .2s}.hero-footer a:hover{color:var(--sand)}
+.scroll{position:absolute;left:50%;bottom:25px;transform:translateX(-50%);display:grid;place-items:center;gap:7px}.scroll svg{width:21px;height:30px}.scroll:after{content:"↓";font-size:19px}
+.content{padding:clamp(68px,9vw,135px) clamp(28px,11vw,180px);border-top:1px solid #ffffff15;background:#0f0e10}.content.alt{background:#171412}.eyebrow{font-size:12px;letter-spacing:.25em;color:#d8ab7b;text-transform:uppercase}
+.content h2{font-size:clamp(38px,6vw,78px);line-height:1.09;font-weight:320;letter-spacing:-.045em;max-width:930px;margin:21px 0 25px}.content p{font-size:16px;line-height:1.75;color:#c7bcb2;max-width:690px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:52px}.card{background:#211d1b;border:1px solid #d5b18d33;min-height:225px;padding:28px;display:flex;flex-direction:column;justify-content:space-between}.card .number{color:#d1a879;font-size:12px;letter-spacing:.15em}.card h3{margin:20px 0 11px;font-weight:440;font-size:24px}.card p{font-size:13px;line-height:1.65;margin:0}
+.note{font-size:12px;letter-spacing:.02em;color:#8f8882!important}
+footer{border-top:1px solid #ffffff1b;padding:27px clamp(28px,11vw,180px);display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:12px;color:#9e968e}
+@keyframes camera{from{transform:scale(1.075) translate(-.6%,0)}to{transform:scale(1.03) translate(.3%,-.5%)}}@keyframes lamp{from{opacity:.68}to{opacity:1;transform:scale(1.1)}}
+@media(max-width:900px){.header{height:77px}.logo{font-size:17px}.nav{gap:17px}.nav a{font-size:11px}.header>.outline{display:none}.hero-body{padding:75px 9vw 95px}.progress-nav{right:25px}.cards{grid-template-columns:1fr}.card{min-height:160px}}
+@media(max-width:650px){.header{padding:0 23px;gap:10px}.logo{font-size:16px}.burger{display:block}.nav{display:none;position:absolute;top:69px;left:15px;right:15px;flex-direction:column;align-items:stretch;gap:0;background:#121214ed;border:1px solid #dbbe9861;border-radius:10px;padding:13px 19px;backdrop-filter:blur(16px)}.nav.open{display:flex}.nav a{padding:13px;font-size:14px}.nav a.active{border-bottom:none;color:var(--sand)}.hero{min-height:100svh}.visual img{object-position:56% center}.visual:after{background:linear-gradient(90deg,#09090ce8 0%,#09090dbd 48%,#09090a6b 100%),linear-gradient(0deg,#09090be8,transparent 35%,#09090b66)}.ambience{width:100vw;height:100vw;right:-25%;top:25%}.hero-body{padding:40px 28px 80px;align-items:center}.intro{transform:translateY(-2vh)}.overline{font-size:9px;letter-spacing:.15em}.overline:before{width:22px}h1{font-size:clamp(44px,10.6vw,66px);letter-spacing:.12em;margin:22px 0}.description{font-size:15px;max-width:330px;margin-bottom:30px}.ctas{gap:11px}.button{padding:0 22px;font-size:12px;min-height:47px}.progress-nav{display:none}.hero-footer{padding:18px 25px 24px;font-size:10px}.hero-footer .edition{display:none}.scroll{left:auto;right:15px;transform:none;bottom:15px}.content{padding:76px 26px}.content h2{font-size:43px}.content p{font-size:15px}.cards{margin-top:32px}.card{min-height:160px}footer{padding:25px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
 </style>
 </head>
 <body>
 <main>
-<div class="hero" id="home">
-<div class="glow" aria-hidden="true"></div>
-<header>
-<a class="brand" href="#home">I M A G I X</a>
-<button class="menu" id="menuBtn" aria-label="Открыть меню" aria-expanded="false" aria-controls="navigation">☰</button>
-<nav id="navigation" aria-label="Главное меню"><a href="#home">Главная</a><a href="#projects">Проекты</a><a href="#approach">Подход</a><a class="nav-pill" href="#contact">Контакты</a></nav>
+<section class="hero" id="home" aria-label="Главный экран">
+<div class="visual"><img id="heroImage" src="https://images.unsplash.com/photo-1767288322682-af2063ad3f49?auto=format&fit=crop&w=2200&q=85" alt="Фотореалистичный интерьер студии в тёплом вечернем свете" fetchpriority="high" decoding="async"></div>
+<div class="ambience" aria-hidden="true"></div><div class="grain" aria-hidden="true"></div>
+<header class="header">
+<a class="logo" href="#home">IMAGIX<small>STUDIO / 3D</small></a>
+<nav class="nav" id="navigation" aria-label="Навигация"><a class="active" href="#home">Главная</a><a href="#projects">Проекты</a><a href="#services">Услуги</a><a href="#about">О нас</a><a href="#contact">Контакты</a></nav>
+<a class="outline" href="#contact">Обсудить проект ↗</a>
+<button class="burger" id="menuButton" aria-controls="navigation" aria-expanded="false" aria-label="Открыть меню">☰</button>
 </header>
-<div class="hero-main">
-<div class="kicker">Cinematic digital experience</div>
-<h1>Beyond<br><em>reality.</em></h1>
-<p class="lede">Свет. Фактура. Атмосфера. Пробный кинематографичный первый экран для будущего сайта — с глубиной и реалистичными деталями.</p>
-<div class="actions"><a class="btn primary" href="#projects">Смотреть концепт <span>↗</span></a><a class="btn" href="#approach">Как это устроено <span>→</span></a></div>
-</div>
-<div class="hero-bottom"><span>IMAGIX / CONCEPT 001</span><a class="scroll-link" href="#projects"><span>Листай вниз</span><span class="scroll-dot" aria-hidden="true"></span></a></div>
-</div>
-<section id="projects" class="content"><div class="eyebrow">01 / Visual direction</div><h2>Картинка, в которой хочется остаться.</h2><p>Вместо абстрактной вращающейся фигуры здесь главный герой — пространство: мягкая подсветка, реальные материалы, полутени и кинематографическая композиция. Сдержанные движения добавляют ощущение жизни, не отвлекая от содержимого.</p><div class="feature-grid"><article class="feature"><b>01 / LIGHT</b><h3>Тёплый свет</h3><p>Контраст тёплых акцентов и глубоких теней.</p></article><article class="feature"><b>02 / MATERIAL</b><h3>Фактура</h3><p>Бетон, стекло, металл и отражения.</p></article><article class="feature"><b>03 / MOTION</b><h3>Движение</h3><p>Деликатное приближение кадра и живая подсветка.</p></article></div></section>
-<section id="approach" class="content"><div class="eyebrow">02 / Technology</div><h2>Красота — без тяжёлой 3D-сцены на телефоне.</h2><p>Этот пробный вариант использует фотографический фон, CSS-освещение и анимацию. Это не интерактивная 3D-модель. Такой подход быстрее грузится на iPhone и подходит для GitHub Pages. При необходимости фон позже заменяется готовым видеолупом или WebGL-сценой.</p></section>
-<section id="contact" class="content"><div class="eyebrow">03 / Next step</div><h2>Основа для настоящего сайта.</h2><p>Концепт можно развивать: добавить свои проекты, портфолио и интерактивные элементы. Кнопки, меню и прокрутка уже работают; контактные данные пока не размещены.</p><a class="btn" href="#home">Вернуться наверх ↑</a></section>
+<div class="hero-body"><div class="intro">
+<div class="overline">Визуализация · Дизайн · Разработка</div>
+<h1>IMAGIX<br>STUDIO</h1>
+<p class="description">Создаём цифровые пространства, в которых свет, материалы и технологии работают вместе.</p>
+<div class="ctas"><a class="button main" href="#projects">Смотреть проекты <span aria-hidden="true">↗</span></a><a class="button alt" href="#services">▷ &nbsp; О концепте</a></div>
+</div></div>
+<aside class="progress-nav" aria-label="Разделы страницы"><a class="active" href="#home" aria-label="Главная">01</a><i></i><a href="#projects" aria-label="Проекты">02</a><a href="#services" aria-label="Услуги">03</a><a href="#about" aria-label="О нас">04</a></aside>
+<div class="hero-footer"><span>КИНЕМАТОГРАФИЧНЫЙ ВЕБ-КОНЦЕПТ</span><a class="scroll" href="#projects" aria-label="Прокрутить к проектам"><svg viewBox="0 0 21 30" fill="none" aria-hidden="true"><rect x="3.5" y="1" width="14" height="27" rx="7" stroke="currentColor"/><path d="M10.5 7v7" stroke="currentColor" stroke-linecap="round"/></svg></a><span class="edition">EST. 2026 — CONCEPT 02</span></div>
+</section>
+<section class="content" id="projects"><div class="eyebrow">01 / Проекты</div><h2>Не очередная 3D-фигура.<br>Настоящая атмосфера.</h2><p>Первый экран построен вокруг реальной фотографии пространства, естественного отражённого света, глубоких теней и плавного движения камеры. Это проверка визуального направления для будущего портфолио.</p><div class="cards"><article class="card"><span class="number">01 / REALISM</span><div><h3>Материалы</h3><p>Реалистичные фактуры и детали без искусственного блеска.</p></div></article><article class="card"><span class="number">02 / CINEMA</span><div><h3>Свет</h3><p>Тёплые акценты, сложные тени и мягкий контраст.</p></div></article><article class="card"><span class="number">03 / WEB</span><div><h3>Движение</h3><p>Лёгкая анимация и адаптация под мобильный экран.</p></div></article></div></section>
+<section class="content alt" id="services"><div class="eyebrow">02 / Подход</div><h2>Визуальный язык, который работает в браузере.</h2><p>В этом варианте используется фотореалистичное изображение и анимация веб-слоёв. Это не трёхмерная геометрия: вращать интерьер нельзя. Для настоящего интерактивного 3D следующим этапом потребуются полноценные модели, PBR-материалы и качественное освещение WebGL.</p></section>
+<section class="content" id="about"><div class="eyebrow">03 / Студия</div><h2>От эскиза к живому цифровому пространству.</h2><p>Это визуальный прототип будущего сайта на GitHub Pages. Структура, текст и навигация готовы для дальнейшей работы; разделы портфолио пока содержат демонстрационные описания.</p></section>
+<section class="content alt" id="contact"><div class="eyebrow">04 / Далее</div><h2>Следующий шаг — реальные проекты.</h2><p>Позже сюда можно добавить проекты, фотографии, 3D-модели и контактную форму. Контактные данные пока не заданы.</p><a class="button main" href="#home">Наверх ↑</a><p class="note">Фон: фотография Robin He / Unsplash. Скетч и веб-версия могут отличаться композиционно.</p></section>
 </main>
-<footer><span>© 2026 IMAGIX — VISUAL PROTOTYPE</span><span>Background photo: Unsplash · Demo concept</span></footer>
+<footer><span>© 2026 IMAGIX · VISUAL CONCEPT</span><span>Designed for mobile & desktop · GitHub Pages</span></footer>
 <script>
-const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('navigation');
-menuBtn.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));menuBtn.setAttribute('aria-label',open?'Закрыть меню':'Открыть меню');menuBtn.textContent=open?'×':'☰'});
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');menuBtn.textContent='☰'}));
+(()=>{const button=document.getElementById('menuButton'),nav=document.getElementById('navigation');button.addEventListener('click',()=>{const opened=nav.classList.toggle('open');button.setAttribute('aria-expanded',String(opened));button.setAttribute('aria-label',opened?'Закрыть меню':'Открыть меню');button.textContent=opened?'×':'☰'});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');button.textContent='☰';button.setAttribute('aria-expanded','false')}));
+const image=document.getElementById('heroImage');image.addEventListener('error',()=>{if(image.dataset.fallback)return;image.dataset.fallback='1';image.src='https://images.unsplash.com/photo-1505873242700-f289a29e1e0f?auto=format&fit=crop&w=2200&q=82'});
+})();
 </script>
-</body>
-</html>
+</body></html>
