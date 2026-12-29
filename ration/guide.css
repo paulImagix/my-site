@@ -107,8 +107,8 @@ h2,h3,h4,dt,strong{font-weight:700;line-height:1.18;text-wrap:balance}
 .strand{position:relative;flex:1 1 0}
 .strand svg{width:100%;height:100%}
 .strand i{position:absolute;width:.49rem;height:.67rem;border-radius:50% 50% 55% 55%;color:#ffd379;
-  background:currentColor;box-shadow:0 0 6px currentColor,0 0 13px color-mix(in srgb,currentColor 48%,transparent);
-  animation:lights 16s ease-in-out var(--phase) infinite}
+  background:currentColor;box-shadow:0 0 6px 1px currentColor,0 0 15px 2px color-mix(in srgb,currentColor 55%,transparent);
+  animation:lights 5.6s ease-in-out var(--phase) infinite,twinkle 1.4s ease-in-out var(--phase) infinite}
 .strand i:before{position:absolute;content:"";height:4px;width:50%;left:25%;bottom:90%;border-radius:1px;background:#cfac69}
 .strand i:after{position:absolute;content:"";width:35%;height:28%;left:14%;top:18%;border-radius:50%;background:#fff8d9}
 .strand i:nth-of-type(1){top:30%;left:12.5%;transform:translateX(-50%) rotate(-12deg)}
@@ -117,6 +117,7 @@ h2,h3,h4,dt,strong{font-weight:700;line-height:1.18;text-wrap:balance}
 .strand i:nth-of-type(4){top:30%;left:87.5%;transform:translateX(-50%) rotate(12deg);color:#ffefa0}
 .strand b{position:absolute;left:-.32rem;top:.11rem;width:.65rem;height:.65rem;background:#ffedae;clip-path:polygon(50% 0%,64% 37%,100% 50%,64% 64%,50% 100%,36% 64%,0 50%,36% 37%)}
 @keyframes lights{0%,100%{color:#ffd16c}25%{color:#ff9381}50%{color:#ffe8ac}75%{color:#88e1cc}}
+@keyframes twinkle{0%,8%,92%,100%{opacity:1}44%,56%{opacity:.21}}
 .day{background:#fffdf4;border-bottom:1px solid #d2e3d7}
 .day:nth-of-type(even){background:#eff4e9}
 .day:last-child{border:0}
