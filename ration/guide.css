@@ -90,6 +90,11 @@ h2,h3,h4,dt,strong{font-weight:700;line-height:1.18;text-wrap:balance}
   overflow:hidden;border-radius:1.1rem;font-size:clamp(1.02rem,1.72vw,1.21875rem);
 }
 .table-head{position:relative;background:var(--green);color:var(--cream)}
+@media(min-width:54.01rem) and (min-height:32rem) {
+ #schedule{overflow:clip}
+ .table-head{position:sticky;top:3.15rem;z-index:2}
+ .day{scroll-margin-top:5.5rem}
+}
 .headings,.day{display:grid;grid-template-columns:var(--grid);align-items:stretch}
 .headings{font-size:.97em;line-height:1.16}
 .headings>span{background:#912e3b;display:grid;place-items:center}
@@ -136,6 +141,11 @@ h2,h3,h4,dt,strong{font-weight:700;line-height:1.18;text-wrap:balance}
 .product{display:flex;align-items:center;gap:.36rem;padding-inline:.36rem .12rem;min-width:0}
 .product>span{min-width:0}
 .food{height:1.48em;width:1.48em;flex:none}
+.supply{display:block;background:url('./supplies.webp') 0 0 / 200% 200% no-repeat}
+.yellowHay{background-position:100% 0}
+.pellets{background-position:0 100%}
+.appleSticks{background-position:100% 100%}
+.first-extra{border-top:1px solid #c8dbcc;padding-top:.44rem;margin-top:.22rem}
 .brace{height:90%;width:.88rem;margin-left:-.25rem}
 .amount{grid-column:3;font-variant-numeric:tabular-nums}
 .mark{display:flex;justify-content:center;align-items:center;min-height:3.9rem;min-width:0}
