@@ -13,7 +13,8 @@ function pose(x, y, angle, size = 1) {
   return `translate(-50%, -50%) translate3d(${x}px,${y}px,0) rotate(${angle}deg) scale(${size})`;
 }
 function scatter(layer, kind, x, width, direction) {
-  const hay = kind === "greenHay" || kind === "yellowHay";
+  const clover = kind === "cloverHay";
+  const hay = clover || kind === "greenHay" || kind === "yellowHay";
   const leaves = kind === "buckthorn";
   const icon = !hay && document.querySelector(`.product use[href$="#${kind}"]`)?.parentElement;
   const count = hay ? 15 : leaves ? 11 : 9;
@@ -21,19 +22,21 @@ function scatter(layer, kind, x, width, direction) {
   const spread = (left + right) / 2, shift = (right - left) / 2;
   for (let i = 0; i < count; i++) {
     const tuft = hay && i % 5 === 2;
+    const flower = clover && i % 4 === 1;
     const sprig = leaves && i % 4 === 1;
     const useIcon = !hay && (!leaves || sprig);
-    const bit = add(layer, useIcon ? "bloom" : leaves ? "leaf" : tuft ? "supply " + kind : "straw");
+    const hayPiece = flower ? "cloverFlower" : tuft ? "supply " + kind : "straw";
+    const bit = add(layer, hay ? hayPiece : useIcon ? "bloom" : "leaf");
     if (useIcon && icon) bit.append(icon.cloneNode(true));
     const reach = random(0.77, 1.02) * (i % 2 ? 1 : 0.89);
-    const size = (hay ? tuft ? 32 : 36 : leaves ? 30 : 29) * random(0.72, 1.16);
+    const size = flower ? random(24, 33) : (hay ? tuft ? 32 : 36 : leaves ? 30 : 29) * random(0.72, 1.16);
     bit.style.width = size + "px";
     const angle = (i / (count - 1) - 0.5) * 3.78 + random(-0.07, 0.07);
     const dx = (shift + Math.sin(angle) * spread) * reach;
     const dy = (23 + Math.cos(angle) * random(132, 166)) * reach;
-    const gravity = random(76, 112);
+    const gravity = flower ? random(55, 76) : random(76, 112);
     const tilt = random(-55, 55);
-    const spin = Math.sign(angle) * random(75, hay ? 260 : 180);
+    const spin = Math.sign(angle) * (flower ? random(35, 88) : random(75, hay ? 260 : 180));
     const sway = random(-15, 15);
     const frames = [];
     for (let step = 0; step <= 16; step++) {
@@ -46,7 +49,7 @@ function scatter(layer, kind, x, width, direction) {
         opacity: Math.min(1, 10 * t, (1 - t) * 3.6)
       });
     }
-    bit.animate(frames, { duration: random(965, 1250), delay: random(0, 90), fill: "both" });
+    bit.animate(frames, { duration: flower ? 1280 : random(965, 1250), delay: random(0, 90), fill: "both" });
   }
 }
 function caption(layer, kind, x, width, direction) {
