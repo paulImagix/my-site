@@ -68,10 +68,13 @@ h2,h3,h4,dt,strong{font-weight:700;line-height:1.18;text-wrap:balance}
 .times>div{display:grid;grid-template-columns:auto auto;justify-content:space-between;align-items:center;gap:.2rem;
   padding:.88rem 1.5rem;border-radius:1.35rem;font-size:clamp(1.38rem,2.58vw,1.94rem);line-height:1.23;font-variant-numeric:tabular-nums}
 .times h3{font-size:inherit}
+.times>div>span{justify-self:end}
+.times small{grid-column:1/-1;justify-self:end;font-size:clamp(.875rem,1.56vw,1.0625rem);line-height:1.24}
+.times small span{white-space:nowrap}
 .sunrise,.reminder{background:#fce8bf}
-.sunrise h3,.caution,.dry{color:#923f20}
+.sunrise h3,.sunrise small,.caution,.dry{color:#923f20}
 .evening{background:#e7e8f5}
-.evening h3{color:#414679}
+.evening h3,.evening small{color:#414679}
 .times p{grid-column:1/-1;font-size:1.06em}
 .total,.extra-info,.skip{margin:.88rem .6rem}
 .total p+p{color:var(--green);font-size:1.11em}
@@ -177,6 +180,7 @@ h2,h3,h4,dt,strong{font-weight:700;line-height:1.18;text-wrap:balance}
 .hay-plan div{display:grid;grid-template-columns:23% 1fr;gap:.5rem;padding:.76rem 0}
 .hay-plan div+div{border-top:1px solid #b8dbcb}
 .hay-plan dt{color:var(--green);font-size:1.06em;line-height:1.38}
+.hay-kind{display:inline-block;max-width:100%}
 .care-body ol{padding-left:1.38em}
 .care-body li{padding-left:.25rem}
 .care-body li+li{margin-top:.26rem}
@@ -265,6 +269,7 @@ h2,h3,h4,dt,strong{font-weight:700;line-height:1.18;text-wrap:balance}
  .times{gap:.53rem}
  .times>div{display:flex;flex-direction:column;align-items:center;padding:.68rem .25rem .73rem;text-align:center;font-size:1.125rem;gap:.18rem;justify-content:flex-start}
  .times h3{font-size:1.22rem}
+ .times small{font-size:clamp(.8125rem,3.375vw,.9375rem);margin-bottom:.22rem}
  .times p{font-size:1.045rem;max-width:9.6rem;text-wrap:pretty;line-height:1.17}
  .total,.extra-info,.skip{margin-inline:.23rem}
  .total{margin-block:.73rem;text-wrap:balance}
@@ -301,6 +306,10 @@ h2,h3,h4,dt,strong{font-weight:700;line-height:1.18;text-wrap:balance}
  .care-body #paste{padding-block:.96rem}
  .malt{font-size:1rem;gap:.38rem;min-height:3.65rem}
  .malt .box{width:2rem;height:2rem}
+}
+@media(max-width:26rem){
+ .times small{font-size:.875rem}
+ .times small span{display:block}
 }
 @media(max-width:23.5rem){
  :root{--inset:.59rem}
